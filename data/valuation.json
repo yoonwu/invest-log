@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T10:53:05.383Z",
+  "generatedAt": "2026-12-05T03:15:33.678Z",
   "usdkrw": {
-    "price": 1322.219970703125,
+    "price": 1316.3900146484375,
     "date": "2026-12-04",
     "source": "yahoo"
   },
@@ -12,38 +12,38 @@
         {
           "ticker": "TQQQ",
           "qty": 1279,
-          "price": 53.66999816894531,
+          "price": 49.38999938964844,
           "currency": "USD",
-          "priceDate": "2026-12-03",
+          "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 90762372,
-          "costKrw": 90383564,
-          "plKrw": 378808,
-          "plPct": 0.42
+          "valueKrw": 83156106,
+          "costKrw": 89985044,
+          "plKrw": -6828938,
+          "plPct": -7.59
         },
         {
           "ticker": "SGOV",
           "qty": 323,
-          "price": 100.44000244140625,
+          "price": 100.47000122070312,
           "currency": "USD",
-          "priceDate": "2026-12-03",
+          "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 42895620,
-          "costKrw": 42875546,
-          "plKrw": 20074,
-          "plPct": 0.05
+          "valueKrw": 42719239,
+          "costKrw": 42686499,
+          "plKrw": 32740,
+          "plPct": 0.08
         },
         {
           "ticker": "SOXL",
           "qty": 18,
-          "price": 47.619998931884766,
+          "price": 38.20000076293945,
           "currency": "USD",
-          "priceDate": "2026-12-03",
+          "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 1133354,
-          "costKrw": 4979166,
-          "plKrw": -3845812,
-          "plPct": -77.24
+          "valueKrw": 905150,
+          "costKrw": 4957211,
+          "plKrw": -4052061,
+          "plPct": -81.74
         },
         {
           "ticker": "USD_CASH",
@@ -52,16 +52,16 @@
           "currency": "USD",
           "priceDate": "2026-12-04",
           "source": "fixed",
-          "valueKrw": 245933,
-          "costKrw": 245933,
+          "valueKrw": 244849,
+          "costKrw": 244849,
           "plKrw": 0,
           "plPct": 0
         }
       ],
-      "totalKrw": 135037279,
-      "costKrw": 138484209,
-      "plKrw": -3446930,
-      "plPct": -2.49
+      "totalKrw": 127025344,
+      "costKrw": 137873603,
+      "plKrw": -10848259,
+      "plPct": -7.87
     },
     {
       "name": "연금저축계좌",
@@ -148,24 +148,24 @@
         {
           "ticker": "TQQQ",
           "qty": 311,
-          "price": 53.66999816894531,
+          "price": 49.38999938964844,
           "currency": "USD",
-          "priceDate": "2026-12-03",
+          "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 22069662,
-          "costKrw": 29288462,
-          "plKrw": -7218800,
-          "plPct": -24.65
+          "valueKrw": 20220132,
+          "costKrw": 29159322,
+          "plKrw": -8939190,
+          "plPct": -30.66
         }
       ],
-      "totalKrw": 22069662,
-      "costKrw": 29288462,
-      "plKrw": -7218800,
-      "plPct": -24.65
+      "totalKrw": 20220132,
+      "costKrw": 29159322,
+      "plKrw": -8939190,
+      "plPct": -30.66
     }
   ],
-  "totalKrw": 203651891,
-  "costKrw": 220841540,
-  "plKrw": -17189649,
-  "plPct": -7.78
+  "totalKrw": 193790426,
+  "costKrw": 220101794,
+  "plKrw": -26311368,
+  "plPct": -11.95
 }
