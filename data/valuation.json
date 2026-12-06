@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T03:15:33.678Z",
+  "generatedAt": "2026-12-06T02:54:33.095Z",
   "usdkrw": {
-    "price": 1316.3900146484375,
-    "date": "2026-12-04",
+    "price": 1322.699951171875,
+    "date": "2026-12-05",
     "source": "yahoo"
   },
   "accounts": [
@@ -16,9 +16,9 @@
           "currency": "USD",
           "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 83156106,
-          "costKrw": 89985044,
-          "plKrw": -6828938,
+          "valueKrw": 83554704,
+          "costKrw": 90416375,
+          "plKrw": -6861671,
           "plPct": -7.59
         },
         {
@@ -28,9 +28,9 @@
           "currency": "USD",
           "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 42719239,
-          "costKrw": 42686499,
-          "plKrw": 32740,
+          "valueKrw": 42924008,
+          "costKrw": 42891111,
+          "plKrw": 32897,
           "plPct": 0.08
         },
         {
@@ -40,9 +40,9 @@
           "currency": "USD",
           "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 905150,
-          "costKrw": 4957211,
-          "plKrw": -4052061,
+          "valueKrw": 909489,
+          "costKrw": 4980973,
+          "plKrw": -4071484,
           "plPct": -81.74
         },
         {
@@ -50,17 +50,17 @@
           "qty": 186,
           "price": 1,
           "currency": "USD",
-          "priceDate": "2026-12-04",
+          "priceDate": "2026-12-05",
           "source": "fixed",
-          "valueKrw": 244849,
-          "costKrw": 244849,
+          "valueKrw": 246022,
+          "costKrw": 246022,
           "plKrw": 0,
           "plPct": 0
         }
       ],
-      "totalKrw": 127025344,
-      "costKrw": 137873603,
-      "plKrw": -10848259,
+      "totalKrw": 127634223,
+      "costKrw": 138534481,
+      "plKrw": -10900258,
       "plPct": -7.87
     },
     {
@@ -129,7 +129,7 @@
           "qty": 487000,
           "price": 1,
           "currency": "KRW",
-          "priceDate": "2026-12-04",
+          "priceDate": "2026-12-05",
           "source": "fixed",
           "valueKrw": 487000,
           "costKrw": 487000,
@@ -152,20 +152,20 @@
           "currency": "USD",
           "priceDate": "2026-12-04",
           "source": "yahoo",
-          "valueKrw": 20220132,
-          "costKrw": 29159322,
-          "plKrw": -8939190,
+          "valueKrw": 20317055,
+          "costKrw": 29299094,
+          "plKrw": -8982039,
           "plPct": -30.66
         }
       ],
-      "totalKrw": 20220132,
-      "costKrw": 29159322,
-      "plKrw": -8939190,
+      "totalKrw": 20317055,
+      "costKrw": 29299094,
+      "plKrw": -8982039,
       "plPct": -30.66
     }
   ],
-  "totalKrw": 193790426,
-  "costKrw": 220101794,
-  "plKrw": -26311368,
+  "totalKrw": 194496228,
+  "costKrw": 220902444,
+  "plKrw": -26406216,
   "plPct": -11.95
 }
