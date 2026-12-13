@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T11:39:12.398Z",
+  "generatedAt": "2026-12-13T09:23:10.070Z",
   "usdkrw": {
     "price": 1323.699951171875,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "source": "yahoo"
   },
   "accounts": [
@@ -50,7 +50,7 @@
           "qty": 186,
           "price": 1,
           "currency": "USD",
-          "priceDate": "2026-12-12",
+          "priceDate": "2026-12-13",
           "source": "fixed",
           "valueKrw": 246208,
           "costKrw": 246208,
@@ -129,7 +129,7 @@
           "qty": 487000,
           "price": 1,
           "currency": "KRW",
-          "priceDate": "2026-12-12",
+          "priceDate": "2026-12-13",
           "source": "fixed",
           "valueKrw": 487000,
           "costKrw": 487000,
