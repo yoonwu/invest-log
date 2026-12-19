@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T01:08:14.992Z",
+  "generatedAt": "2026-12-19T00:58:39.750Z",
   "usdkrw": {
-    "price": 1340.280029296875,
-    "date": "2026-12-18",
+    "price": 1344.02001953125,
+    "date": "2026-12-19",
     "source": "yahoo"
   },
   "accounts": [
@@ -12,56 +12,56 @@
         {
           "ticker": "TQQQ",
           "qty": 1279,
-          "price": 45.45000076293945,
+          "price": 53.880001068115234,
           "currency": "USD",
-          "priceDate": "2026-12-16",
+          "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 77911217,
-          "costKrw": 91618104,
-          "plKrw": -13706887,
-          "plPct": -14.96
+          "valueKrw": 92619808,
+          "costKrw": 91873760,
+          "plKrw": 746048,
+          "plPct": 0.81
         },
         {
           "ticker": "SGOV",
           "qty": 323,
-          "price": 100.58000183105469,
+          "price": 100.29000091552734,
           "currency": "USD",
-          "priceDate": "2026-12-16",
+          "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 43542134,
-          "costKrw": 43461179,
-          "plKrw": 80955,
-          "plPct": 0.19
+          "valueKrw": 43537741,
+          "costKrw": 43582455,
+          "plKrw": -44714,
+          "plPct": -0.1
         },
         {
           "ticker": "SOXL",
           "qty": 18,
-          "price": 35.959999084472656,
+          "price": 45.27000045776367,
           "currency": "USD",
-          "priceDate": "2026-12-16",
+          "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 867536,
-          "costKrw": 5047176,
-          "plKrw": -4179640,
-          "plPct": -82.81
+          "valueKrw": 1095188,
+          "costKrw": 5061260,
+          "plKrw": -3966072,
+          "plPct": -78.36
         },
         {
           "ticker": "USD_CASH",
           "qty": 186,
           "price": 1,
           "currency": "USD",
-          "priceDate": "2026-12-18",
+          "priceDate": "2026-12-19",
           "source": "fixed",
-          "valueKrw": 249292,
-          "costKrw": 249292,
+          "valueKrw": 249988,
+          "costKrw": 249988,
           "plKrw": 0,
           "plPct": 0
         }
       ],
-      "totalKrw": 122570179,
-      "costKrw": 140375751,
-      "plKrw": -17805572,
-      "plPct": -12.68
+      "totalKrw": 137502725,
+      "costKrw": 140767463,
+      "plKrw": -3264738,
+      "plPct": -2.32
     },
     {
       "name": "연금저축계좌",
@@ -70,20 +70,20 @@
           "ticker": "456600",
           "name": "TIME글로벌AI",
           "qty": 588,
-          "price": 44290,
+          "price": 43970,
           "currency": "KRW",
           "priceDate": "2026-12-18",
           "source": "naver",
-          "valueKrw": 26042520,
+          "valueKrw": 25854360,
           "costKrw": 25016119,
-          "plKrw": 1026401,
-          "plPct": 4.1
+          "plKrw": 838241,
+          "plPct": 3.35
         }
       ],
-      "totalKrw": 26042520,
+      "totalKrw": 25854360,
       "costKrw": 25016119,
-      "plKrw": 1026401,
-      "plPct": 4.1
+      "plKrw": 838241,
+      "plPct": 3.35
     },
     {
       "name": "ISA",
@@ -92,20 +92,20 @@
           "ticker": "456600",
           "name": "TIME글로벌AI",
           "qty": 432,
-          "price": 44290,
+          "price": 43970,
           "currency": "KRW",
           "priceDate": "2026-12-18",
           "source": "naver",
-          "valueKrw": 19133280,
+          "valueKrw": 18995040,
           "costKrw": 19093800,
-          "plKrw": 39480,
-          "plPct": 0.21
+          "plKrw": -98760,
+          "plPct": -0.52
         }
       ],
-      "totalKrw": 19133280,
+      "totalKrw": 18995040,
       "costKrw": 19093800,
-      "plKrw": 39480,
-      "plPct": 0.21
+      "plKrw": -98760,
+      "plPct": -0.52
     },
     {
       "name": "Fomo",
@@ -114,14 +114,14 @@
           "ticker": "0195S0",
           "name": "TIGER SK하이닉스단일종목레버리지",
           "qty": 530,
-          "price": 3900,
+          "price": 3690,
           "currency": "KRW",
           "priceDate": "2026-12-18",
           "source": "naver",
-          "valueKrw": 2067000,
+          "valueKrw": 1955700,
           "costKrw": 8471950,
-          "plKrw": -6404950,
-          "plPct": -75.6
+          "plKrw": -6516250,
+          "plPct": -76.92
         },
         {
           "ticker": "KRW_CASH",
@@ -129,7 +129,7 @@
           "qty": 487000,
           "price": 1,
           "currency": "KRW",
-          "priceDate": "2026-12-18",
+          "priceDate": "2026-12-19",
           "source": "fixed",
           "valueKrw": 487000,
           "costKrw": 487000,
@@ -137,10 +137,10 @@
           "plPct": 0
         }
       ],
-      "totalKrw": 2554000,
+      "totalKrw": 2442700,
       "costKrw": 8958950,
-      "plKrw": -6404950,
-      "plPct": -71.49
+      "plKrw": -6516250,
+      "plPct": -72.73
     },
     {
       "name": "토스 볼스위칭",
@@ -148,24 +148,24 @@
         {
           "ticker": "TQQQ",
           "qty": 311,
-          "price": 45.45000076293945,
+          "price": 53.880001068115234,
           "currency": "USD",
-          "priceDate": "2026-12-16",
+          "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 18944792,
-          "costKrw": 29688509,
-          "plKrw": -10743717,
-          "plPct": -36.19
+          "valueKrw": 22521314,
+          "costKrw": 29771354,
+          "plKrw": -7250040,
+          "plPct": -24.35
         }
       ],
-      "totalKrw": 18944792,
-      "costKrw": 29688509,
-      "plKrw": -10743717,
-      "plPct": -36.19
+      "totalKrw": 22521314,
+      "costKrw": 29771354,
+      "plKrw": -7250040,
+      "plPct": -24.35
     }
   ],
-  "totalKrw": 189244771,
-  "costKrw": 223133129,
-  "plKrw": -33888358,
-  "plPct": -15.19
+  "totalKrw": 207316139,
+  "costKrw": 223607686,
+  "plKrw": -16291547,
+  "plPct": -7.29
 }
