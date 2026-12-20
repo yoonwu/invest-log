@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T00:58:39.750Z",
+  "generatedAt": "2026-12-20T00:20:22.905Z",
   "usdkrw": {
-    "price": 1344.02001953125,
+    "price": 1347,
     "date": "2026-12-19",
     "source": "yahoo"
   },
@@ -16,9 +16,9 @@
           "currency": "USD",
           "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 92619808,
-          "costKrw": 91873760,
-          "plKrw": 746048,
+          "valueKrw": 92825166,
+          "costKrw": 92077464,
+          "plKrw": 747702,
           "plPct": 0.81
         },
         {
@@ -28,9 +28,9 @@
           "currency": "USD",
           "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 43537741,
-          "costKrw": 43582455,
-          "plKrw": -44714,
+          "valueKrw": 43634274,
+          "costKrw": 43679087,
+          "plKrw": -44813,
           "plPct": -0.1
         },
         {
@@ -40,9 +40,9 @@
           "currency": "USD",
           "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 1095188,
-          "costKrw": 5061260,
-          "plKrw": -3966072,
+          "valueKrw": 1097616,
+          "costKrw": 5072481,
+          "plKrw": -3974865,
           "plPct": -78.36
         },
         {
@@ -52,15 +52,15 @@
           "currency": "USD",
           "priceDate": "2026-12-19",
           "source": "fixed",
-          "valueKrw": 249988,
-          "costKrw": 249988,
+          "valueKrw": 250542,
+          "costKrw": 250542,
           "plKrw": 0,
           "plPct": 0
         }
       ],
-      "totalKrw": 137502725,
-      "costKrw": 140767463,
-      "plKrw": -3264738,
+      "totalKrw": 137807598,
+      "costKrw": 141079574,
+      "plKrw": -3271976,
       "plPct": -2.32
     },
     {
@@ -152,20 +152,20 @@
           "currency": "USD",
           "priceDate": "2026-12-18",
           "source": "yahoo",
-          "valueKrw": 22521314,
-          "costKrw": 29771354,
-          "plKrw": -7250040,
+          "valueKrw": 22571248,
+          "costKrw": 29837363,
+          "plKrw": -7266115,
           "plPct": -24.35
         }
       ],
-      "totalKrw": 22521314,
-      "costKrw": 29771354,
-      "plKrw": -7250040,
+      "totalKrw": 22571248,
+      "costKrw": 29837363,
+      "plKrw": -7266115,
       "plPct": -24.35
     }
   ],
-  "totalKrw": 207316139,
-  "costKrw": 223607686,
-  "plKrw": -16291547,
-  "plPct": -7.29
+  "totalKrw": 207670946,
+  "costKrw": 223985806,
+  "plKrw": -16314860,
+  "plPct": -7.28
 }
